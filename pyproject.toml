@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hwpfill"
+version = "0.1.0"
+description = "신청서 양식(HWP·HWPX)의 빈칸을 엑셀 값으로 채우고 서명을 얹는 도구. Fill Korean HWP/HWPX forms and stamp signatures without Hancom Office."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kyounghan Bae", email = "info@unicupcompany.com" }]
+keywords = ["hwp", "hwpx", "hancom", "korean", "form", "signature", "한글", "신청서"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Natural Language :: Korean",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Office Suites",
+]
+dependencies = ["hwpkit[full]~=1.0.5", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/qorud02/hwpfill"
+Issues = "https://github.com/qorud02/hwpfill/issues"
+
+[project.scripts]
+hwpfill = "hwpfill.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
