@@ -7,7 +7,7 @@
 ## 설치
 
 ```bash
-pip install hwpfill
+pip install git+https://github.com/qorud02/hwpfill.git
 ```
 
 파이썬이 없는 윈도우 컴퓨터에서는 [Releases](https://github.com/qorud02/hwpfill/releases)에서 `hwpfill.exe`를 받으면 됩니다. 신청서 파일을 `hwpfill.exe` 위에 끌어다 놓으면 빈칸 목록 엑셀이 생깁니다. 값을 적은 뒤 신청서와 엑셀을 함께 끌어다 놓으면 채운 파일이 생깁니다.
